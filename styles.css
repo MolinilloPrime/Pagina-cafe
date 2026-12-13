@@ -1,0 +1,107 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5eee5;
+    font-family: Arial, sans-serif;
+    color: #2c1d1a;
+}
+
+header {
+    background-color: rgb(160, 125, 79);
+    text-align: center;
+    padding-top: 15px;
+}
+
+header div {
+    background-color: rgb(136, 109, 74);
+    color: #2c1d1a;
+    padding: 5px;
+}
+
+.catalogo {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.targeta {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+}
+
+.targeta img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.targeta h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.targeta p {
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.targeta span {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #a0522d;
+}
+
+.targeta button {
+    background-color: #886d4a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.targeta button:hover {
+    background-color: #5c4033;
+}
+
+.targeta:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.resumen {
+    background-color: white;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.resumen h2 {
+    margin-bottom: 15px;
+}
+
+.resumen ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.resumen li {
+    padding: 5px;
+}

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>La casa del cafe</h1>
+        <h2>cafe artesanal</h2>
+
+        <div>
+            <p>cafe creado con mucho amor</p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="catalogo">
+
+            <article class="targeta">
+                <img src="img/images.jpg" alt="Taza de café Espresso">
+                <h3>Espresso</h3>
+                <p>Café intenso y aromático, preparado con granos seleccionados.</p>
+                <span>2,50 €</span>
+                <button onclick="pedirCafe('Espresso')">Pedir</button>
+            </article>
+
+            <article class="targeta">
+                <img src="img/cafe-1599479980.avif" alt="Café Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Café espresso acompañado de leche cremosa y espuma.</p>
+                <span>3,50 €</span>
+                <button onclick="pedirCafe('Cappuccino')">Pedir</button>
+            </article>
+
+            <article class="targeta">
+                <img src="img/images (1).jpg" alt="Café Latte">
+                <h3>Latte</h3>
+                <p>Una mezcla suave de espresso y leche vaporizada.</p>
+                <span>3,20 €</span>
+                <button onclick="pedirCafe('Latte')">Pedir</button>
+            </article>
+
+        </section>
+
+        <section class="resumen">
+            <h2>Mis pedidos</h2>
+            <p id="mensaje">Todavía no has pedido nada.</p>
+            <p>Total de pedidos: <span id="total">0</span></p>
+
+            <ul id="listaPedidos"></ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
